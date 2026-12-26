@@ -4,11 +4,14 @@
 
 [**English README**](README.md) · [**联系与定制合作**](#联系我与定制合作)
 
+![video-preflight 命令行预览](assets/preview.png)
+
 ## 快速使用
 
 ```bash
+python3 video_preflight.py --self-test
 python3 video_preflight.py --help
-python3 video_preflight.py your_prompt.txt
+python3 video_preflight.py --platform flow --mode t2v --input your_prompt.txt
 ```
 
 ---

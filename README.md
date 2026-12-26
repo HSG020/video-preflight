@@ -7,6 +7,8 @@
 
 [**中文说明 (README_CN)**](README_CN.md) · [**Quick Start**](#quick-start) · [**Work With Me**](#connect--custom-projects)
 
+![video-preflight CLI Preview](assets/preview.png)
+
 ---
 
 ## What It Catches (Exit `0` = PASS, Exit `2` = BLOCK)
@@ -22,9 +24,12 @@
 git clone https://github.com/HSG020/video-preflight.git
 cd video-preflight
 
+# Run built-in self-tests
+python3 video_preflight.py --self-test
+
 # Check a prompt or script file (exit 0 = pass, exit 2 = block)
 python3 video_preflight.py --help
-python3 video_preflight.py prompt.txt
+python3 video_preflight.py --platform flow --mode t2v --input prompt.txt
 ```
 
 ---
